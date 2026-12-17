@@ -79,7 +79,7 @@ python main.py
 
 ## Author
 
-YOUR NAME
+Muhammadali Tillabayev
 
 ## Learning Objectives
 
